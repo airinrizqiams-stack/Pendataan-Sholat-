@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendataan Sholat Siswa/Siswi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h2>Pendataan Sholat</h2>
+    <p>Siswa/Siswi</p>
+  </div>
+
+  <div class="card">
+    <input type="text" id="nama" placeholder="Nama Siswa/Siswi">
+
+    <input type="text" id="kelas" placeholder="Kelas">
+
+    <select id="jk">
+      <option value="">Pilih Jenis Kelamin</option>
+      <option value="Laki-laki">Laki-laki</option>
+      <option value="Perempuan">Perempuan</option>
+    </select>
+
+    <select id="sholat">
+      <option>Subuh</option>
+      <option>Dzuhur</option>
+      <option>Ashar</option>
+      <option>Maghrib</option>
+      <option>Isya</option>
+    </select>
+
+    <select id="status">
+      <option value="sholat">Sholat</option>
+      <option value="tidak">Tidak</option>
+      <option value="haid">Haid</option>
+    </select>
+
+    <button onclick="tambahData()">Tambah Data</button>
+  </div>
+
+  <input class="search" type="text" id="search" placeholder="Cari nama..." onkeyup="searchData()">
+
+  <div class="rekap">
+    <div class="box sholat-box">
+      <p>Sholat</p>
+      <h3 id="sholatCount">0</h3>
+    </div>
+    <div class="box tidak-box">
+      <p>Tidak</p>
+      <h3 id="tidakCount">0</h3>
+    </div>
+    <div class="box haid-box">
+      <p>Haid</p>
+      <h3 id="haidCount">0</h3>
+    </div>
+  </div>
+
+  <ul id="list"></ul>
+
+  <button class="hapus" onclick="hapusSemua()">Hapus Semua</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
